@@ -1,22 +1,17 @@
-# Hoopoe
+<p align="center">
+  <img src="assets/logo.png" alt="A pixel-art hoopoe" width="194">
+</p>
 
-A todo list that you and your coding agent share, in a side panel of the
-[Rex](https://www.superlogical.com) terminal.
+<h1 align="center">Hoopoe</h1>
 
-```
-  Ship the importer                                              2/5
-        ▄▄▄
-  ━━━━━━ ▀▀▀▀▀ ─────────────────────────────────────────────────────
+<p align="center">
+  A todo list that you and your coding agent share, in a side panel of the
+  <a href="https://www.superlogical.com">Rex</a> terminal.
+</p>
 
-  Todo · 3
-▎ ◉ #3 Guard the nil session in SidebarView
-  ○ #4 Add a regression test
-  ○ #5 Update the changelog
-
-  Done · 2
-  ✓ #1 Reproduce the crash
-  ✓ #2 Capture the stack trace
-```
+<p align="center">
+  <img src="assets/demo.png" alt="The Hoopoe panel: four open items, two done, and the bird on the progress bar" width="588">
+</p>
 
 - **One list, two editors.** The agent drives it with the `hoopoe` CLI. You
   use the panel: click or press a key to add, edit, tick off, reorder and
